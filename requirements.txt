@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.2
+yfinance>=0.2.40
+smartapi-python
+pyotp
+logzero
+streamlit
+pyngrok
+plotly
+requests
+pandas_ta
